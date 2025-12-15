@@ -1,0 +1,27 @@
+import React from 'react'
+
+const NavBar = ({showLoginHandler,showRegisterHandler , showLogOut , logOutHandler}) => {
+  const firmName = localStorage.getItem('firmName');
+
+  return (
+    <div>
+      <div className="navSection">
+        <div className="company">
+          Vendor Dashboard
+        </div>
+        <div className="firmName">
+          <h2>{firmName}</h2>
+        </div>
+        <div className="userAuth">
+          {!showLogOut ? <>
+          <span onClick={showLoginHandler}>Login /</span>
+          <span onClick={showRegisterHandler}>Register</span>
+          </> : <span onClick={logOutHandler}>Logout</span> }
+          
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default NavBar

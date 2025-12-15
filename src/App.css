@@ -1,0 +1,450 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navSection {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    background-color: orange;
+    align-items: center;
+    color: white;
+    padding: 0 20px;
+    font-size: large;
+}
+
+.navSection span {
+    cursor: pointer;
+}
+
+/* ---------------- SIDEBAR ---------------- */
+.sideBarSection {
+    width: 100%;
+    max-width: 15%;
+    height: 105vh;
+    padding-top: 10px;
+    background-color: lightgray;
+}
+
+.sideBarSection ul li {
+    list-style-type: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: medium;
+    cursor: pointer;
+}
+
+/* ---------------- MAIN LAYOUT ---------------- */
+.collectionSection {
+    display: flex;
+}
+
+/* ---------------- AUTH FORMS ---------------- */
+.loginSection,
+.registerSection {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.authForm {
+    width: 100%;
+    max-width: 50%;
+    margin-top: -230px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.authForm label {
+    width: 100%;
+    max-width: 55%;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.authForm input {
+    width: 100%;
+    max-width: 55%;
+    height: 30px;
+    margin-bottom: 15px;
+    padding: 5px;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
+
+/* ---------------- BUTTON ---------------- */
+.btnSubmit {
+    margin: 15px 0;
+}
+
+.btnSubmit button {
+    height: 30px;
+    width: 80px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    background-color: white;
+    transition: 0.3s ease;
+}
+
+.btnSubmit button:hover {
+    background-color: #f0f0f0;
+}
+
+/* ---------------- ADD FIRM FORM ---------------- */
+.firmSection {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.tableForm {
+    width: 100%;
+    max-width: 450px;   /* smaller form width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 25px 20px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.tableForm h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.tableForm label {
+    width: 100%;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.tableForm input {
+    width: 100%;
+    height: 32px;
+    margin-bottom: 15px;
+    padding: 5px 8px;
+    border: 1px solid gray;
+    border-radius: 6px;
+}
+
+/* file input styled */
+.tableForm input[type="file"] {
+    padding: 4px;
+    border: none;
+}
+
+/* ---------------- CHECKBOX STYLES ---------------- */
+.check-inp {
+    width: 100%;
+    margin: 12px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.check-inp > label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.inputs-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* checkbox labels beside box */
+.checkbox-container label {
+    font-size: 14px;
+    color: #444;
+    cursor: pointer;
+}
+
+/* custom checkbox style */
+.checkbox-container input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #4caf50;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.checkbox-container input[type="checkbox"]:checked {
+    background-color: #4caf50;
+    border-color: #4caf50;
+}
+
+.checkbox-container input[type="checkbox"]:checked::after {
+    content: "✔";
+    font-size: 12px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+}
+
+/* Products Table */
+
+.table-page {
+  width: 100%;
+  min-height: calc(100vh - 70px);
+  padding: 40px 30px;
+  display: flex;
+  justify-content: center;
+  background: #f5f7fb;
+  box-sizing: border-box;
+}
+
+.table-wrapper {
+  width: 90%;
+  max-width: 1100px;
+}
+
+/* ===============================
+   PRODUCT TABLE
+================================= */
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* ===============================
+   TABLE HEADER
+================================= */
+
+.product-table thead {
+  background: linear-gradient(135deg, #5f5cff, #4b46e5);
+}
+
+.product-table th {
+  padding: 18px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+/* Center image & delete column */
+.product-table th:nth-child(3),
+.product-table th:nth-child(4),
+.product-table td:nth-child(3),
+.product-table td:nth-child(4) {
+  text-align: center;
+}
+
+/* ===============================
+   TABLE BODY
+================================= */
+
+.product-table td {
+  padding: 18px;
+  font-size: 16px;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+/* Price highlight */
+.product-table td:nth-child(2) {
+  font-weight: 600;
+  color: #16a34a;
+}
+
+/* ===============================
+   ROW HOVER EFFECT
+================================= */
+
+.product-table tbody tr {
+  transition: background 0.25s ease, transform 0.2s ease;
+}
+
+.product-table tbody tr:hover {
+  background: #f9fafb;
+  transform: scale(1.01);
+}
+
+/* ===============================
+   PRODUCT IMAGE
+================================= */
+
+.product-table img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+/* ===============================
+   DELETE BUTTON
+================================= */
+
+.product-table button {
+  padding: 9px 16px;
+  background: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.product-table button:hover {
+  background: #dc2626;
+  transform: translateY(-1px);
+}
+
+.product-table button:active {
+  transform: scale(0.96);
+}
+
+/* ===============================
+   EMPTY MESSAGE
+================================= */
+
+.table-page p {
+  font-size: 18px;
+  color: #6b7280;
+  margin-top: 40px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .table-wrapper {
+    width: 100%;
+  }
+
+  .product-table th,
+  .product-table td {
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .product-table img {
+    width: 55px;
+    height: 55px;
+  }
+}
+
+
+/* Full-page center */
+.error-section {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* 404 Text */
+.error-code {
+  font-size: 160px;
+  font-weight: 800;
+  color: transparent;
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  -webkit-background-clip: text;
+  background-clip: text;
+  letter-spacing: 10px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Sub text */
+.error-text {
+  font-size: 24px;
+  color: #475569;
+  margin-top: -20px;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Fade up animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.error-btn {
+  margin-top: 30px;
+  padding: 12px 28px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.error-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.35);
+}
